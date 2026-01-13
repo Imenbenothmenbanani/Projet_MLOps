@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/258724803777587990/39c5447fb0e942998ef4306bec92583b/artifacts
+end_time: 1768304296898
+entry_point_name: ''
+experiment_id: '258724803777587990'
+lifecycle_stage: active
+run_id: 39c5447fb0e942998ef4306bec92583b
+run_name: invincible-shoat-957
+run_uuid: 39c5447fb0e942998ef4306bec92583b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768304296790
+status: 3
+tags: []
+user_id: imenb

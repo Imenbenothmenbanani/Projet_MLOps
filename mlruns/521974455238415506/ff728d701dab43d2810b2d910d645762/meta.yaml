@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/521974455238415506/ff728d701dab43d2810b2d910d645762/artifacts
+end_time: 1768309563305
+entry_point_name: ''
+experiment_id: '521974455238415506'
+lifecycle_stage: active
+run_id: ff728d701dab43d2810b2d910d645762
+run_name: '1'
+run_uuid: ff728d701dab43d2810b2d910d645762
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768309563203
+status: 3
+tags: []
+user_id: imenb

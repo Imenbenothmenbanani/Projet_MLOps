@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/521974455238415506/45bc02e6d3cd422dba43da6ff70d0346/artifacts
+end_time: 1768309572525
+entry_point_name: ''
+experiment_id: '521974455238415506'
+lifecycle_stage: active
+run_id: 45bc02e6d3cd422dba43da6ff70d0346
+run_name: overjoyed-bat-345
+run_uuid: 45bc02e6d3cd422dba43da6ff70d0346
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768309566964
+status: 3
+tags: []
+user_id: imenb

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/113156448762688758/a095bf95568c400eb77e5de4d79cf884/artifacts
+end_time: 1768306853765
+entry_point_name: ''
+experiment_id: '113156448762688758'
+lifecycle_stage: active
+run_id: a095bf95568c400eb77e5de4d79cf884
+run_name: stylish-owl-849
+run_uuid: a095bf95568c400eb77e5de4d79cf884
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768306853665
+status: 3
+tags: []
+user_id: imenb

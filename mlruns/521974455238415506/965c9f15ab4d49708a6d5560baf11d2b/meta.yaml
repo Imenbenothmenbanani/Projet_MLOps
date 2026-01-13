@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/521974455238415506/965c9f15ab4d49708a6d5560baf11d2b/artifacts
+end_time: 1768309563134
+entry_point_name: ''
+experiment_id: '521974455238415506'
+lifecycle_stage: active
+run_id: 965c9f15ab4d49708a6d5560baf11d2b
+run_name: painted-dove-31
+run_uuid: 965c9f15ab4d49708a6d5560baf11d2b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768309562826
+status: 3
+tags: []
+user_id: imenb

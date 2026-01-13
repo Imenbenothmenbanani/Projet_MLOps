@@ -67,3 +67,4 @@ def log_evaluation_to_mlflow(evaluation_result: dict, metrics_prefix: str = ""):
 
 if __name__ == "__main__":
     logger.info("Module d'évaluation prêt à être utilisé")
+

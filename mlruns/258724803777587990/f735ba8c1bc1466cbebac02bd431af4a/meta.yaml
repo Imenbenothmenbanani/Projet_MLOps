@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/258724803777587990/f735ba8c1bc1466cbebac02bd431af4a/artifacts
+end_time: 1768304294493
+entry_point_name: ''
+experiment_id: '258724803777587990'
+lifecycle_stage: active
+run_id: f735ba8c1bc1466cbebac02bd431af4a
+run_name: resilient-duck-133
+run_uuid: f735ba8c1bc1466cbebac02bd431af4a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768304294403
+status: 3
+tags: []
+user_id: imenb

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/258724803777587990/d599a4381ca7478d9287905a65c8be5f/artifacts
+end_time: 1768304303452
+entry_point_name: ''
+experiment_id: '258724803777587990'
+lifecycle_stage: active
+run_id: d599a4381ca7478d9287905a65c8be5f
+run_name: wistful-moth-566
+run_uuid: d599a4381ca7478d9287905a65c8be5f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768304297113
+status: 3
+tags: []
+user_id: imenb

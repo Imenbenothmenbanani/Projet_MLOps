@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/113156448762688758/011e059462cf46358218f7f4ce87e5b6/artifacts
+end_time: 1768306850710
+entry_point_name: ''
+experiment_id: '113156448762688758'
+lifecycle_stage: active
+run_id: 011e059462cf46358218f7f4ce87e5b6
+run_name: honorable-fish-568
+run_uuid: 011e059462cf46358218f7f4ce87e5b6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768306850094
+status: 3
+tags: []
+user_id: imenb
