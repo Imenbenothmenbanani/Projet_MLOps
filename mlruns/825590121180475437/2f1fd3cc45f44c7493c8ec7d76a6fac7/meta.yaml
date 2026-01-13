@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/825590121180475437/2f1fd3cc45f44c7493c8ec7d76a6fac7/artifacts
+end_time: 1768295054443
+entry_point_name: ''
+experiment_id: '825590121180475437'
+lifecycle_stage: active
+run_id: 2f1fd3cc45f44c7493c8ec7d76a6fac7
+run_name: unleashed-sponge-211
+run_uuid: 2f1fd3cc45f44c7493c8ec7d76a6fac7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768295047677
+status: 3
+tags: []
+user_id: imenb

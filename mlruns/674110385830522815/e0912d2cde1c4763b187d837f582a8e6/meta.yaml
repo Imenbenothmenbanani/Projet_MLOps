@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815/e0912d2cde1c4763b187d837f582a8e6/artifacts
+end_time: 1768295013182
+entry_point_name: ''
+experiment_id: '674110385830522815'
+lifecycle_stage: active
+run_id: e0912d2cde1c4763b187d837f582a8e6
+run_name: grandiose-newt-74
+run_uuid: e0912d2cde1c4763b187d837f582a8e6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768295005657
+status: 3
+tags: []
+user_id: imenb

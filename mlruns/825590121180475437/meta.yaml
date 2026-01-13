@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/825590121180475437
+creation_time: 1768295047424
+experiment_id: '825590121180475437'
+last_update_time: 1768295047424
+lifecycle_stage: active
+name: production-pipeline

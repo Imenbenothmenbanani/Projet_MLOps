@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815/05605666f02543a99a6a5c929735115d/artifacts
+end_time: 1768294980637
+entry_point_name: ''
+experiment_id: '674110385830522815'
+lifecycle_stage: active
+run_id: 05605666f02543a99a6a5c929735115d
+run_name: salty-pug-351
+run_uuid: 05605666f02543a99a6a5c929735115d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768294980530
+status: 3
+tags: []
+user_id: imenb

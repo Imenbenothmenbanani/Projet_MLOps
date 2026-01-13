@@ -1,0 +1,21 @@
+stages:
+  - test
+  - build
+
+lint:
+  stage: test
+  script:
+    - pip install flake8
+    - flake8 src/
+
+build_image:
+  stage: build
+  script:
+    - docker build -t mlops-breast-cancer .
+    - docker push <registry>/mlops-breast-cancer
+
+smoke_test:
+  stage: test
+  script:
+    - python src/train.py  # Avec params smoke (ex. small data)
+  trigger: cron  # Planifié via GitLab

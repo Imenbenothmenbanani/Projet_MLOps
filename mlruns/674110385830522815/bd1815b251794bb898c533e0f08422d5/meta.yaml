@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815/bd1815b251794bb898c533e0f08422d5/artifacts
+end_time: 1768294981741
+entry_point_name: ''
+experiment_id: '674110385830522815'
+lifecycle_stage: active
+run_id: bd1815b251794bb898c533e0f08422d5
+run_name: bedecked-conch-21
+run_uuid: bd1815b251794bb898c533e0f08422d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768294981622
+status: 3
+tags: []
+user_id: imenb

@@ -1,0 +1,5 @@
+data/*.csv
+mlflow/
+.zenml/
+__pycache__/
+*.pyc

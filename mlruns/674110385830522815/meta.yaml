@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815
+creation_time: 1768294970722
+experiment_id: '674110385830522815'
+last_update_time: 1768294970722
+lifecycle_stage: active
+name: hyperparameter-optimization

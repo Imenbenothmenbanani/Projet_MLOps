@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815/a98768ff97574a068d4f72c4abfb36b7/artifacts
+end_time: 1768294988954
+entry_point_name: ''
+experiment_id: '674110385830522815'
+lifecycle_stage: active
+run_id: a98768ff97574a068d4f72c4abfb36b7
+run_name: chill-shrike-692
+run_uuid: a98768ff97574a068d4f72c4abfb36b7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768294988832
+status: 3
+tags: []
+user_id: imenb

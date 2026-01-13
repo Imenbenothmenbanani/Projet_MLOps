@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/imenb/Desktop/mlops-breast-cancer/mlops-breast-cancer/mlruns/674110385830522815/86d8ffdb6b42400ab88e9b2012716edc/artifacts
+end_time: 1768294972305
+entry_point_name: ''
+experiment_id: '674110385830522815'
+lifecycle_stage: active
+run_id: 86d8ffdb6b42400ab88e9b2012716edc
+run_name: sedate-ox-599
+run_uuid: 86d8ffdb6b42400ab88e9b2012716edc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768294972206
+status: 3
+tags: []
+user_id: imenb
